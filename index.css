@@ -1,0 +1,32 @@
+.navbar-nav{
+    display: flex;
+    justify-content: end;
+    justify-items: end;
+    margin-left: 500px;
+}
+.d-flex{
+    margin-left: 120px;
+}
+
+
+#banner{
+    background-color: #730099;
+}
+#col{
+    color: white;
+    align-content: center;
+}
+#button{
+    border-color: white;
+    color: white;
+}
+.flash{
+    background-color: white;
+    border: none;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+.row{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
